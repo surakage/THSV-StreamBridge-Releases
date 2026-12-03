@@ -24,13 +24,13 @@ StreamBridge connects to your streaming app in two ways:
 3. **OBS:** select **Connect OBS for me** and you are done. **Other apps:** choose the **Application**, give it a **Connection name**, check the **Local WebSocket URL**, and paste the **Password or token** (Streamlabs only).
 4. Tick **Protect and save this connection on this computer**, then select **Save connection**.
 
-If you are not sure of the port, select **Discover local endpoints**. Without a direct connection, StreamBridge falls back to scene changes reported by Streamer.bot.
+If you are not sure of the port, select **Find Apps**. Without a direct connection, StreamBridge falls back to scene changes reported by Streamer.bot.
 
 With OBS, Streamer Punishments switches filters **through Streamer.bot**, so connect OBS inside Streamer.bot too. With Meld Studio and Streamlabs Desktop it works through the scene connection.
 
 ### 2. Add the main overlays
 
-1. Open **Overlays** and find **Set up your overlays**.
+1. Open **Overlays** and find **Overlay Setup**.
 2. Pick your **Streaming app**. The wizard shows the exact steps for that app.
 3. For each source, copy the URL with its copy button and use the width and height it lists.
 4. In OBS: **Sources > + > Browser**, paste the URL and enter the size. Leave **Shutdown source when not visible** and **Refresh browser when scene becomes active** off.
@@ -44,13 +44,13 @@ The main addresses (port `8787` is the default):
 | Alerts only | `http://127.0.0.1:8787/overlay/alerts` |
 | Chat and alerts together | `http://127.0.0.1:8787/overlay/` |
 | Multichat dock (reply from OBS) | `http://127.0.0.1:8787/overlay/chat/dock` |
-| Closed Captions | copy it from **Closed Captions > Caption browser source** |
-| Emote & GIF wall | copy it from **Chat Overlay > Emote & GIF wall** |
+| Closed Captions | copy it from **Closed Captions > Caption Source** |
+| Emote & GIF wall | copy it from **Chat Overlay > Emote Wall** |
 | Viewer counter | copy it from **Chat Overlay > Viewer counter** |
 
-The dock is not for your scene. Add it in OBS as a **Custom Browser Dock**. Use **Copy dock URL** on the **Chat Overlay** page.
+The dock is not for your scene. Add it in OBS as a **Custom Browser Dock**. Use **Copy Dock** on the **Chat Overlay** page.
 
-The **Emote & GIF wall** makes every emote posted in chat (Twitch, YouTube and Kick, plus BTTV, FFZ and 7TV emotes) float across the screen. Open **Chat Overlay > Emote & GIF wall**, pick how many emotes, their size, speed and movements, and which chats feed it. The preview shows sample faces as you change things. Copy the URL and add it as a 1920 × 1080 browser source below your chat and alerts. The settings live in the URL, so copy it again after a change.
+The **Emote Wall** makes every emote posted in chat (Twitch, YouTube and Kick, plus BTTV, FFZ and 7TV emotes) float across the screen. Open **Chat Overlay > Emote Wall**, pick how many emotes, their size, speed and movements, and which chats feed it. The preview shows sample faces as you change things. Copy the URL and add it as a 1920 × 1080 browser source below your chat and alerts. The settings live in the URL, so copy it again after a change.
 
 The **Viewer counter** shows live viewers from Twitch, YouTube, Kick, TikTok and Facebook, either one pill per platform or one total, and you can switch each platform on or off. Streamer.bot sends each count about once a minute while you are live, and a platform disappears when it goes offline. Pick the look on **Chat Overlay > Viewer counter**, copy the URL and add it as a browser source (start at 600 × 120). Twitch, YouTube and Kick counts come from Streamer.bot, TikTok from the TikFinity desktop app (keep it open), and Facebook from your Facebook Page connection.
 
@@ -61,8 +61,8 @@ Most features use the pattern `http://127.0.0.1:8787/overlay/addons/<module id>`
 1. Open the feature's card on **Extensions**.
 2. Open its **Overlay** tab, then **Open overlay & test**.
 3. Pick a **Card position** and **Card size**. Choose a corner or edge that is free in your layout, so the card stays off your webcam, chat and gameplay. The URL updates as you pick.
-4. Select **Copy overlay URL** and add it as a full-canvas browser source (1920 × 1080, or 1080 × 1920 on a vertical canvas).
-5. With the feature enabled, select **Show exact template** to see a sample and size your source.
+4. Select **Copy URL** and add it as a full-canvas browser source (1920 × 1080, or 1080 × 1920 on a vertical canvas).
+5. With the feature enabled, select **Show Template** to see a sample and size your source.
 
 Reward-card features (Fan Crown, First Five, Viewer Spotlight, Roll Call, Chat Play Pack) offer four sizes: compact and regular, each in landscape or vertical.
 
@@ -72,12 +72,12 @@ Twitch's clip player refuses to play inside a page opened on `127.0.0.1`. So the
 
 ### Vertical (portrait) canvas
 
-In **Set up your overlays** on the **Overlays** page, open **Horizontal / vertical source options** on a source to copy its vertical URL and size. To run a second, portrait OBS profile, use **Clone a landscape or portrait profile** under **Direct scene connections**. It needs its own unused WebSocket port. See [Vertical scene layouts](../vertical-scene-layouts.md) and [Redemption overlay sizes](../redemption-overlay-sizes.md).
+In **Overlay Setup** on the **Overlays** page, open **Source Options** on a source to copy its vertical URL and size. To run a second, portrait OBS profile, use **Clone a landscape or portrait profile** under **Connections**. It needs its own unused WebSocket port. See [Vertical scene layouts](../vertical-scene-layouts.md) and [Redemption overlay sizes](../redemption-overlay-sizes.md).
 
 ## Check it works
 
-1. In **Set up your overlays** on the **Overlays** page, select **Open design preview** (core sources) or **Send safe preview** (feature sources). The sample should appear once in your streaming app.
-2. On a feature's **Overlay** tab, select **Show exact template**.
+1. In **Overlay Setup** on the **Overlays** page, select **Preview** (core sources) or **Send safe preview** (feature sources). The sample should appear once in your streaming app.
+2. On a feature's **Overlay** tab, select **Show Template**.
 3. On **Scene connections**, your saved connection should show as connected.
 
 ## Common problems

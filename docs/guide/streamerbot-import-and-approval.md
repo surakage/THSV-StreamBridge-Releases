@@ -16,10 +16,10 @@ Some features also need to *run* a Streamer.bot action, for example switching a 
 
 ### Part 1: Make and import the one Streamer.bot import
 
-1. In the wizard, open **Streamer.bot** and scroll to **One Streamer.bot import**.
-2. Select **Select enabled features**. The list has three parts: **Always included** (required), **Included features** (built-in extensions) and **Integrations** (such as Ko-fi).
+1. In the wizard, open **Streamer.bot** and scroll to **Import**.
+2. Select **Match Enabled**. The list has three parts: **Always included** (required), **Included features** (built-in extensions) and **Integrations** (such as Ko-fi).
 3. Untick anything you do not plan to use.
-4. Select **Create & download one import**. One `.sb` file downloads.
+4. Select **Download Import**. One `.sb` file downloads.
 5. In Streamer.bot, select **Import** on the top toolbar and drag the `.sb` file in.
 6. If this is an update, keep overwriting on, so actions are updated and not duplicated.
 7. Accept Streamer.bot's custom C# warning only for a file you made in the wizard or from the official release.
@@ -31,7 +31,7 @@ Make a new import every time you turn on a new feature, install an add-on or upd
 
 The import already contains the triggers that are the same for everyone. That includes the Twitch, YouTube and Kick intake triggers (chat, follows, subs, cheers, raids, reward redemptions, stream online/offline). **Do not add those again by hand**, or events will arrive twice.
 
-1. Select **Review trigger contract** to open the **Recommended trigger checklist** for your exact import.
+1. Select **Trigger Contract** to open the **Trigger Checklist** for your exact import.
 2. Add only the triggers it lists that depend on your setup. Examples: hotkeys or Stream Deck buttons, a Ko-fi donation trigger, or the five-minute **THSV StreamBridge Health** timed action on Monitor Connections. (Launch Bridge's **Streamer.bot Started** trigger now comes with the import.)
 3. Leave every other THSV action with no triggers.
 4. For TikTok, the mapping is done in TikFinity instead. See [TikTok](platforms/tiktok.md).
@@ -44,13 +44,13 @@ If **verify now** finds missing, disabled or duplicate triggers, it offers **Bac
 2. Open its **Streamer.bot** tab, then the **Approve Streamer.bot actions** step. (Features that never run an action do not have this step.)
 3. StreamBridge checks Streamer.bot for the actions this feature needs. Under **Recommended for this add-on**, each action shows `found in Streamer.bot`, `not found` or `approved`.
 4. Select **Approve recommended (N)** to approve all of the found actions in one click.
-5. If an action is `not found`, import the feature first (Part 1). Or open **Choose an action manually**, pick the **Streamer.bot group**, pick the **Action**, then select **Add selected action** and **Save action grants**.
+5. If an action is `not found`, import the feature first (Part 1). Or open **Choose an action manually**, pick the **Streamer.bot group**, pick the **Action**, then select **Add selected action** and **Save Grants**.
 6. Confirm the prompt.
 7. **No restart needed.** Approvals and removals take effect straight away, even while you are live. The wizard only asks for a restart when the feature was just installed and is not running yet.
 
-If the action list looks empty, select **Refresh action names**, or select **Inspect actions** at the top of the **Streamer.bot** page.
+If the action list looks empty, select **Refresh Actions**, or select **Inspect actions** at the top of the **Streamer.bot** page.
 
-StreamBridge saves the action's ID, not its name, so renaming an approved action in Streamer.bot does not break it. You can remove an approval with the **✕** next to it, then **Save action grants**.
+StreamBridge saves the action's ID, not its name, so renaming an approved action in Streamer.bot does not break it. You can remove an approval with the **✕** next to it, then **Save Grants**.
 
 ## Check it works
 
